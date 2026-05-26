@@ -1,6 +1,4 @@
 ## DAY 2
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+We finished all the individual circuit designs today (to be checked by the mentors tomorrow). Mainly updated our project repository with all the information before we start testing the connections tomorrow.
 ___
