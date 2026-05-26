@@ -1,0 +1,2 @@
+-Cirkit designer for individual components 
+- Ensured all components were present 
