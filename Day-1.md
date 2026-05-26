@@ -1,6 +1,6 @@
 ## DAY 1
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+Today started by opening the packages and checking all the components. Then we started making circuits online for all the sensors in Circuit Designer and learning how all the connections work.
+
+(add photos)
 ___
