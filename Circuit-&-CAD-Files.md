@@ -1,8 +1,9 @@
 ## 🔗 Block and Circuit Diagram
 
-> _Add your circuit diagram and system architecture here._  
-> _Add the URL of the page created in CirkitDesigner or other similar tool that was used to generate the circuit diagram._  
-> _Upload your image in the repo (SVG and PNG) and embed it:_  
+ML8511 Test - https://app.cirkitdesigner.com/project/9cd83212-0450-4e9e-8bd4-eb09e30223fc
+VOC Gas Sensor Test - https://app.cirkitdesigner.com/project/6406ce41-034b-4ce1-8c21-1dfa5d13e5bb
+DHT22 - https://app.cirkitdesigner.com/project/5c6c6b3d-b7f9-4cb6-bf56-b0efaf461391
+MQ135 - https://app.cirkitdesigner.com/project/2e398bb9-1c40-4086-947e-d60b333bfa38
 
 ---
 
