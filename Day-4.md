@@ -1,6 +1,4 @@
 ## DAY 4
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+Today we finished the proper code with the working live website for one node communicating with the hub. Meanwhile we finished soldering one node, which is ready. We were not able to make both nodes communicate with the hub, and will try that Tommorow along with the cad of the shell of each node to 3d print.
 ___
