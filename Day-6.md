@@ -1,6 +1,4 @@
 ## DAY 6
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+Today we fixed our code and the uv readings are now coming correctly. We finalised our cad design and have put 4 for printing. We finished soldering our 4th node and tested all sensors together a few times.
 ___
